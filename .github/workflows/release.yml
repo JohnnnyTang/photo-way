@@ -142,7 +142,7 @@ jobs:
 
       # ---- desktop app: NSIS + MSI (Windows), universal dmg (macOS) ----
       - name: Build app bundles
-        uses: tauri-apps/tauri-action@action-v1.0.0
+        uses: tauri-apps/tauri-action@action-v1.0.1
         with:
           projectPath: app
           args: ${{ matrix.tauri_args }} --config src-tauri/release-bundle.config.json
